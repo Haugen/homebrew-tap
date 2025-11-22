@@ -3,7 +3,7 @@ cask "bcu" do
   name "bcu"
   desc "Branch Cleaner Upper - Interactive git branch cleanup tool"
   homepage "https://github.com/Haugen/bcu"
-  version "0.1.1"
+  version "0.1.2"
 
   livecheck do
     skip "Auto-generated on release."
@@ -14,22 +14,22 @@ cask "bcu" do
   on_macos do
     on_intel do
       url "https://github.com/Haugen/bcu/releases/download/v#{version}/bcu_Darwin_x86_64.tar.gz"
-      sha256 "7d7f49795c95466cbd588ea71be29ea8a0e97b2c2a0dc8c925611f5cb1555363"
+      sha256 "c052c8954fdba8b56c419817c2dc364607bfc77ef67fda0d8b3d74e27c717f71"
     end
     on_arm do
       url "https://github.com/Haugen/bcu/releases/download/v#{version}/bcu_Darwin_arm64.tar.gz"
-      sha256 "670a3f0e8e5a45d62beae9635b8a75df41a45f27e8f3cab0c8b7f528a6815533"
+      sha256 "7dc3dbf1d79cabdbd8f5bb9b019ffa8c3d84bbe2b3dd36a7b243aae10da2977e"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Haugen/bcu/releases/download/v#{version}/bcu_Linux_x86_64.tar.gz"
-      sha256 "9c0c1f019352819c9aa89c348a556fa2da27086c8bc4cee8ed2101bbca857079"
+      sha256 "a288858264a540e469304a356e7545de7629d326dbe2290549d93d5249a3f3c5"
     end
     on_arm do
       url "https://github.com/Haugen/bcu/releases/download/v#{version}/bcu_Linux_arm64.tar.gz"
-      sha256 "82129733da66a9ae2f5fb57e622f1d2327ab1b290c55be8e9e8a1c1bea7c4632"
+      sha256 "b682e88c0b19490bcf37d273d614329879194c00eb6011d2fbfbee66de9c0c73"
     end
   end
 
